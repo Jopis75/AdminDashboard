@@ -1,4 +1,4 @@
-#Uppdragsbeskrivning
+# Uppdragsbeskrivning
 Kunden SmartParking vill ha en responsiv instrumentpanel (dashboard) där
 garagepersonalen kan övervaka beläggningen, se de senaste transaktionerna och hantera felanmälda
 parkeringsrutor. Sidan ska se proffsig ut, fungera på både mobil och desktop och klara Lighthouse
