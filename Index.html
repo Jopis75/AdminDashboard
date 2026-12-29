@@ -171,6 +171,10 @@
       const faultReportingText = document.getElementById('fault-reporting-text');
       const faultReportingBadge = document.getElementById('fault-reporting-badge');
 
+      repairModal.addEventListener('shown.bs.modal', () => {
+        repairModal.focus();
+      });
+
       confirmRepair.addEventListener('click', () => {
         repairStatus.textContent = 'Åtgärdad';
         repairStatus.className = 'badge text-bg-success';
@@ -184,7 +188,7 @@
         if (faultsCount === 0) {
           faultReportingBadge.className = 'visually-hidden';
         }
-        
+
         bootstrap.Modal.getInstance(repairModal).hide();
       });
     </script>
