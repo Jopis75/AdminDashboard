@@ -34,6 +34,7 @@ body {
 .sidebar-nav .nav-link {
   color: #F8F8FF;
   white-space: nowrap;
+  border-radius: 0.375rem;
 }
 
 .sidebar-nav .nav-link:hover,
@@ -47,10 +48,10 @@ body {
   padding: 1.5rem 1rem;
 }
 
-.dashboard-card {
+/* .dashboard-card {
   border: 0;
   box-shadow: 0 0.125rem 0.375rem rgba(0, 0, 0, 0.08);
-}
+} */
 
 @media (min-width: 768px) {
   .header-actions {
