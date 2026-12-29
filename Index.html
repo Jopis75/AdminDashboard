@@ -35,7 +35,6 @@
               <a class="nav-link" href="#">Inställningar</a>
             </nav>
           </div>
-
           <section class="col-12 col-lg-10 main-content">
             <div class="container-fluid">
               <div class="row">
@@ -43,7 +42,6 @@
                   <h1 class="h3 mb-4">Översikt</h1>
                 </div>
               </div>
-
               <div class="row g-3">
                 <section class="col-12 col-lg-4">
                   <article class="card dashboard-card h-100">
@@ -65,12 +63,67 @@
                   <article class="card dashboard-card h-100">
                     <div class="card-body">
                       <h2 class="card-title h6 text-muted">Felanmälda rutor</h2>
-                      <p class="display-6 mb-0">
-                        <span class="badge text-bg-danger">1 st</span>
-                      </p>
+                      <p class="display-6 mb-0">1 st</p>
+                      <span class="badge text-bg-danger">Åtgärd krävs</span>
                     </div>
                   </article>
                 </section>
+              </div>
+              <div class="row mt-4">
+                <div class="col-12">
+                  <section class="card dashboard-card">
+                    <div class="card-header bg-white py-3">
+                      <h2 class="h5 mb-0">Senaste parkeringar</h2>
+                    </div>
+                    <div class="card-body p-0">
+                      <div class="table-responsive">
+                        <table class="table table-hover table-striped align-middle mb-0">
+                          <caption class="visually-hidden">De fem senaste bilarna som parkerat</caption>
+                          <thead class="table-light">
+                            <tr>
+                              <th scope="col">Registreringsnummer</th>
+                              <th scope="col">Tidpunkt</th>
+                              <th scope="col">Parkeringsruta</th>
+                              <th scope="col">Status</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>ABC 123</td>
+                              <td>202612-29 10:15</td>
+                              <td>A-12</td>
+                              <td><span class="badge text-bg-success">Aktiv</span></td>
+                            </tr>
+                            <tr>
+                              <td>XYZ 789</td>
+                              <td>2026-12-29 09:42</td>
+                              <td>B-07</td>
+                              <td><span class="badge text-bg-secondary">Avslutad</span></td>
+                            </tr>
+                            <tr>
+                              <td>KLM 456</td>
+                              <td>2026-12-29 09:18</td>
+                              <td>C-21</td>
+                              <td><span class="badge text-bg-success">Aktiv</span></td>
+                            </tr>
+                            <tr>
+                              <td>DEF 321</td>
+                              <td>2026-12-29 08:55</td>
+                              <td>A-05</td>
+                              <td><span class="badge text-bg-secondary">Avslutad</span></td>
+                            </tr>
+                            <tr>
+                              <td>QWE 654</td>
+                              <td>2026-12-29 08:30</td>
+                              <td>D-14</td>
+                              <td><span class="badge text-bg-success">Aktiv</span></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </section>
+                </div>
               </div>
             </div>
           </section>
