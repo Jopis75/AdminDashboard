@@ -125,12 +125,64 @@
                   </section>
                 </div>
               </div>
+              <div class="row mt-4">
+                <div class="col-12">
+                  <section class="card dashboard-card">
+                    <div class="card-header bg-white py-3">
+                      <h2 class="h5 mb-0">Felanmälningar</h2>
+                    </div>
+                    <div class="card-body">
+                      <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+                        <div>
+                          <p class="fw-semibold mb-1">C-14: Laddstolpe ur funktion (Kortslutning).</p>
+                          <span id="repair-status" class="badge text-bg-danger">Åtgärd krävs</span>
+                        </div>
+                        <button id="repair-button" class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#repair-modal">
+                          Markera som åtgärdad
+                        </button>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+              </div>
             </div>
           </section>
         </div>
       </div>
     </main>
 
+    <div class="modal fade" id="repair-modal" tabindex="-1" aria-labelledby="repair-modal-label" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="repair-modal-label">Bekräfta åtgärd</h2>
+            <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Stäng"></button>
+          </div>
+          <div class="modal-body">
+            Vill du markera denna ruta som reparerad?
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">Stäng</button>
+            <button id="confirm-repair" class="btn btn-danger" type="button">Bekräfta</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const repairModal = document.getElementById('repair-modal');
+      const confirmRepair = document.getElementById('confirm-repair');
+      const repairStatus = document.getElementById('repair-status');
+      const repairButton = document.getElementById('repair-button');
+
+      confirmRepair.addEventListener('click', () => {
+        repairStatus.className = 'badge text-bg-success';
+        repairStatus.textContent = 'Åtgärdad';
+        repairButton.disabled = true;
+        repairButton.textContent = 'Åtgärdad';
+        bootstrap.Modal.getInstance(repairModal).hide();
+      });
+    </script>
   </body>
 </html>
