@@ -179,8 +179,12 @@
         repairButton.textContent = 'Åtgärdad';
         repairButton.className = 'btn btn-success';
 
-        faultReportingText.innerText = (parseInt(faultReportingText.innerText) - 1) + ' st';
-        faultReportingBadge.className = 'visually-hidden';
+        var faultsCount = parseInt(faultReportingText.innerText) - 1;
+        faultReportingText.innerText = faultsCount + ' st';
+        if (faultsCount === 0) {
+          faultReportingBadge.className = 'visually-hidden';
+        }
+        
         bootstrap.Modal.getInstance(repairModal).hide();
       });
     </script>
