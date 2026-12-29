@@ -1,4 +1,5 @@
-Uppdragsbeskrivning: Kunden SmartParking vill ha en responsiv instrumentpanel (dashboard) där
+#Uppdragsbeskrivning#
+Kunden SmartParking vill ha en responsiv instrumentpanel (dashboard) där
 garagepersonalen kan övervaka beläggningen, se de senaste transaktionerna och hantera felanmälda
 parkeringsrutor. Sidan ska se proffsig ut, fungera på både mobil och desktop och klara Lighthouse
 tillgänglighetstest. Du väljer själv om du vill bygga med Bootstrap 5 eller Tailwind CSS (inlämning av minst
