@@ -15,13 +15,6 @@
             <div class="col-12 col-md-6">
               <a class="navbar-brand fw-semibold text-white" href="#">Admin Dashboard</a>
             </div>
-            <div class="col-12 col-md-6">
-              <div class="header-actions d-flex align-items-center justify-content-md-end gap-3">
-                <label class="visually-hidden" for="header-search">Sök</label>
-                <input id="header-search" class="form-control header-search" type="search" placeholder="Sök..." />
-                <button class="btn btn-outline-light btn-sm" type="button">Profil</button>
-              </div>
-            </div>
           </div>
         </div>
       </header>
@@ -47,7 +40,7 @@
                   <article class="card dashboard-card h-100">
                     <div class="card-body">
                       <h2 class="card-title h6 text-muted">Totala intäkter idag</h2>
-                      <p class="display-6 mb-0">4 500 kr</p>
+                      <p class="display-6 mb-0">4500 kr</p>
                     </div>
                   </article>
                 </section>
@@ -62,9 +55,9 @@
                 <section class="col-12 col-lg-4">
                   <article class="card dashboard-card h-100">
                     <div class="card-body">
-                      <h2 class="card-title h6 text-muted">Felanmälda rutor</h2>
-                      <p class="display-6 mb-0">1 st</p>
-                      <span class="badge text-bg-danger">Åtgärd krävs</span>
+                      <h2 class="card-title h6 text-muted">Felanmälda parkeringsrutor</h2>
+                      <p id="fault-reporting-text" class="display-6 mb-0">1 st</p>
+                      <span id="fault-reporting-badge" class="badge text-bg-danger">Åtgärd krävs</span>
                     </div>
                   </article>
                 </section>
@@ -159,7 +152,7 @@
             <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Stäng"></button>
           </div>
           <div class="modal-body">
-            Vill du markera denna ruta som reparerad?
+            Bekräfta denna som åtgärdad?
           </div>
           <div class="modal-footer">
             <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">Stäng</button>
@@ -175,12 +168,19 @@
       const confirmRepair = document.getElementById('confirm-repair');
       const repairStatus = document.getElementById('repair-status');
       const repairButton = document.getElementById('repair-button');
+      const faultReportingText = document.getElementById('fault-reporting-text');
+      const faultReportingBadge = document.getElementById('fault-reporting-badge');
 
       confirmRepair.addEventListener('click', () => {
-        repairStatus.className = 'badge text-bg-success';
         repairStatus.textContent = 'Åtgärdad';
+        repairStatus.className = 'badge text-bg-success';
+
         repairButton.disabled = true;
         repairButton.textContent = 'Åtgärdad';
+        repairButton.className = 'btn btn-success';
+
+        faultReportingText.innerText = (parseInt(faultReportingText.innerText) - 1) + ' st';
+        faultReportingBadge.className = 'visually-hidden';
         bootstrap.Modal.getInstance(repairModal).hide();
       });
     </script>

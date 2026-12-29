@@ -1,9 +1,9 @@
 body {
-  background-color: #f4f6f9;
+  background-color: #F8F8FF;
 }
 
 .app-header {
-  background-color: #212529;
+  background-color: #000000;
   padding: 0.75rem 1rem;
 }
 
@@ -20,27 +20,27 @@ body {
 }
 
 .sidebar {
-  background-color: #343a40;
+  background-color: #2F4F4F;
 }
 
 .sidebar-nav {
   display: flex;
   flex-direction: row;
-  gap: 0.25rem;
+  gap: 0.5rem;
   overflow-x: auto;
-  padding: 0.5rem;
+  padding: 2.0rem;
 }
 
 .sidebar-nav .nav-link {
-  color: #d6d8db;
+  color: #F8F8FF;
   white-space: nowrap;
 }
 
 .sidebar-nav .nav-link:hover,
 .sidebar-nav .nav-link:focus,
 .sidebar-nav .nav-link.active {
-  background-color: #495057;
-  color: #fff;
+  background-color: #808080;
+  color: #F8F8FF;
 }
 
 .main-content {
