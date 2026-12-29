@@ -1,0 +1,79 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.app-header {
+  background-color: #212529;
+  padding: 0.75rem 1rem;
+}
+
+.header-actions {
+  margin-top: 0.75rem;
+}
+
+.header-search {
+  max-width: 16rem;
+}
+
+.app-layout {
+  min-height: calc(100vh - 64px);
+}
+
+.sidebar {
+  background-color: #343a40;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: row;
+  gap: 0.25rem;
+  overflow-x: auto;
+  padding: 0.5rem;
+}
+
+.sidebar-nav .nav-link {
+  color: #d6d8db;
+  white-space: nowrap;
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link:focus,
+.sidebar-nav .nav-link.active {
+  background-color: #495057;
+  color: #fff;
+}
+
+.main-content {
+  padding: 1.5rem 1rem;
+}
+
+.dashboard-card {
+  border: 0;
+  box-shadow: 0 0.125rem 0.375rem rgba(0, 0, 0, 0.08);
+}
+
+@media (min-width: 768px) {
+  .header-actions {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .sidebar {
+    min-height: calc(100vh - 64px);
+  }
+
+  .sidebar-nav {
+    flex-direction: column;
+    overflow-x: visible;
+    padding: 1rem 0.75rem;
+  }
+
+  .sidebar-nav .nav-link {
+    border-radius: 0.375rem;
+  }
+
+  .main-content {
+    padding: 2rem;
+  }
+}

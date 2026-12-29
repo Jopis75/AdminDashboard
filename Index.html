@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin Dashboard</title>
+    <link href="./node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="./style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <header class="app-header">
+        <div class="container-fluid">
+          <div class="row align-items-center g-0">
+            <div class="col-12 col-md-6">
+              <a class="navbar-brand fw-semibold text-white" href="#">Admin Dashboard</a>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="header-actions d-flex align-items-center justify-content-md-end gap-3">
+                <label class="visually-hidden" for="header-search">Sök</label>
+                <input id="header-search" class="form-control header-search" type="search" placeholder="Sök..." />
+                <button class="btn btn-outline-light btn-sm" type="button">Profil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container-fluid app-layout">
+        <div class="row g-0">
+          <div class="col-12 col-lg-2 sidebar">
+            <nav class="sidebar-nav" aria-label="Huvudnavigering">
+              <a class="nav-link active" href="#" aria-current="page">Översikt</a>
+              <a class="nav-link" href="#">Användare</a>
+              <a class="nav-link" href="#">Rapporter</a>
+              <a class="nav-link" href="#">Inställningar</a>
+            </nav>
+          </div>
+
+          <section class="col-12 col-lg-10 main-content">
+            <div class="container-fluid">
+              <div class="row">
+                <div class="col-12">
+                  <h1 class="h3 mb-4">Översikt</h1>
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <section class="col-12 col-lg-4">
+                  <article class="card dashboard-card h-100">
+                    <div class="card-body">
+                      <h2 class="card-title h6 text-muted">Totala intäkter idag</h2>
+                      <p class="display-6 mb-0">4 500 kr</p>
+                    </div>
+                  </article>
+                </section>
+                <section class="col-12 col-lg-4">
+                  <article class="card dashboard-card h-100">
+                    <div class="card-body">
+                      <h2 class="card-title h6 text-muted">Aktuell beläggning</h2>
+                      <p class="display-6 mb-0">87%</p>
+                    </div>
+                  </article>
+                </section>
+                <section class="col-12 col-lg-4">
+                  <article class="card dashboard-card h-100">
+                    <div class="card-body">
+                      <h2 class="card-title h6 text-muted">Felanmälda rutor</h2>
+                      <p class="display-6 mb-0">
+                        <span class="badge text-bg-danger">1 st</span>
+                      </p>
+                    </div>
+                  </article>
+                </section>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
